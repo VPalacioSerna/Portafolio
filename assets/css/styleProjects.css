@@ -1,0 +1,28 @@
+body {
+  background-color: #0b0114; 
+  color: #ffffff;
+}
+.card {
+  background-color: #1e1135; 
+  border: 1px solid #3d2b5e;
+  color: white;
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.btn-primary {
+  background-color: #9d4edd; 
+  border: none;
+}
+.btn-primary:hover {
+  background-color: #7b2cbf;
+}
+.btn-outline-light:hover {
+  color: #0b0114;
+}
+.tech-badge {
+  background-color: #3d2b5e;
+  color: #e0aaff;
+  font-size: 0.8rem;
+}
